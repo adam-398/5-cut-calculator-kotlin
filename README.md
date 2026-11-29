@@ -1,28 +1,60 @@
-# Woodworking Helper
-A simple woodworking utility app built with Kotlin and Jetpack Compose.
+# Five Cut
+
+![Five Cut: a perfectly square sled in five cuts](assets/feature-graphic.jpg)
+
+Five Cut is a woodworking helper for squaring a crosscut sled with the five-cut method. Cut a test strip, enter four measurements, and the app tells you how far to move the fence, down to 0.05 mm.
+
+[Get it on Google Play](https://play.google.com/store/apps/details?id=dev.auroralaboratories.fivecutmethod)
+
+## Screenshots
+
+<p>
+  <img src="assets/screenshot-1-square-your-sled.jpg" alt="Fence adjustment result" width="250">
+  <img src="assets/screenshot-2-know-when-square.jpg" alt="Square result, no adjustment needed" width="250">
+  <img src="assets/screenshot-3-no-account.jpg" alt="No accounts, no ads, no internet" width="250">
+</p>
 
 ## Features
 
-**5 Cut Method Calculator**
-Calculates the fence adjustment required to square a cross-cut sled on a table saw using the 5 cut method.
+- Five-cut method: enter the strip widths and lengths and get the exact fence adjustment
+- Tells you which direction to move the fence, and when the sled is already square
+- Pivot position setting (left or right of the blade)
+- Built-in inch and mm unit converter, with fractions like 1 3/4
+- No accounts, no ads, works fully offline
 
-**Inches to MM Converter**
-Converts imperial measurements to metric.
+## Platforms
 
-## Formulas
+| Platform | Status |
+|----------|--------|
+| Android  | Released on Google Play |
+| iOS      | In progress, not yet released |
 
-**5 cut method:**
-`Adjustment = ((A - B) / 4) × (Pivot Distance / Cut Length)`
-Where A and B are the far and near side measurements of the 5th offcut strip. Result is in millimetres.
+## Tech stack
 
-**Inches to millimetres:**
-`mm = inches × 25.4`
+Five Cut is built with Kotlin Multiplatform and Compose Multiplatform. The UI and calculation logic are shared between Android and iOS.
 
-## Tech Stack
+- **UI:** Compose Multiplatform
+- **Tests:** Kotlin unit tests for the calculation, parsing and formatting logic
+- **CI:** GitHub Actions builds and tests every push
 
-- Kotlin
-- Jetpack Compose
+### Android
 
-## Getting Started
+Requirements: Android Studio, JDK 17 or later.
 
-Clone the repository and open in Android Studio. Run on an emulator or physical device — no API keys or permissions required.
+```
+./gradlew :androidApp:assembleDebug
+```
+
+Or open the project in Android Studio and run the `androidApp` configuration.
+
+### iOS
+
+Requirements: macOS, Xcode.
+
+Open `iosApp/iosApp.xcodeproj` in Xcode and run on a device or simulator.
+
+### Tests
+
+```
+./gradlew :shared:allTests
+```
