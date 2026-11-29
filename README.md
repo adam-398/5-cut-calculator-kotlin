@@ -4,8 +4,6 @@
 
 Five Cut is a woodworking helper for squaring a crosscut sled with the five-cut method. Cut a test strip, enter four measurements, and the app tells you how far to move the fence, down to 0.05 mm.
 
-[Get it on Google Play](https://play.google.com/store/apps/details?id=dev.auroralaboratories.fivecutmethod)
-
 ## Screenshots
 
 <p>
