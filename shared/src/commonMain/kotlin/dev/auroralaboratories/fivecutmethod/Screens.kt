@@ -74,7 +74,7 @@ fun WoodworkingHelperScreen() {
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
             TopAppBar(
-                title = { Text("Woodworking Helper", style = MaterialTheme.typography.titleLarge) },
+                title = { Text("Five Cut", style = MaterialTheme.typography.titleLarge) },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.background,
                     scrolledContainerColor = MaterialTheme.colorScheme.background
